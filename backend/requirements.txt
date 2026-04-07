@@ -1,0 +1,40 @@
+# FIIP Backend — Python Dependencies
+# Install: pip install -r requirements.txt
+
+# ── API Framework ──────────────────────────────────
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+python-dotenv==1.0.1
+pydantic==2.6.4
+
+# ── Database ───────────────────────────────────────
+motor==3.3.2              # Async MongoDB driver
+pymongo==4.6.2
+
+# ── ML Core ────────────────────────────────────────
+scikit-learn==1.4.1       # RandomForest, GradientBoosting
+numpy==1.26.4
+pandas==2.2.1
+joblib==1.3.2
+
+# ── NLP / Sentiment ────────────────────────────────
+vaderSentiment==3.3.2     # Lightweight sentiment (fallback)
+# transformers==4.38.0    # Uncomment for FinBERT (needs GPU/4GB RAM)
+# torch==2.2.0            # Uncomment for FinBERT
+
+# ── LLM Integration ────────────────────────────────
+openai==1.14.0            # GPT-4 for chat feature
+
+# ── Web Scraping (Phase 2) ─────────────────────────
+# requests==2.31.0
+# beautifulsoup4==4.12.3
+# httpx==0.27.0
+# playwright==1.42.0      # For JS-heavy sites
+
+# ── Data Processing ────────────────────────────────
+scipy==1.12.0
+
+# ── Testing ────────────────────────────────────────
+pytest==8.1.0
+httpx==0.27.0             # For FastAPI test client
